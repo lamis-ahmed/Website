@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./Login.css">
+    <title>Login Page</title>
+</head>
+<body>
+ <div id="contanir" class="contanir">
+    <div class="backgroundImage"></div> 
+    
+    <div class="form_contanit">
+        <h2>Login</h2>
+        <p class="subtitle">Join our community and help improve our neighborhood</p>
+        <form id="formlog">
+             <label>Full Name</label>
+            <input type="text" placeholder="Enter Your full name.." autocomplete="true" id="namelog">
+              <small class="error" id="nameError"></small>
+              
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter Your email address.." id="emaillog">
+             <small class="error" id="emailError"></small>
+            
+            <label>Password</label>
+            <input type="password" placeholder="Enter Your password.." id="passwordlog">
+             <small class="error" id="passwordError"></small>
+            
+            <!-- <label>National Id</label>
+            <input type="text" placeholder="Enter Your national id..">
+             <small class="error" id="idError"></small> -->
+            
+            <button type="submit" id="btn_log">Login Succsesfully</button>
+            
+            <hr>
+            <p class="sign-text"> Do not have an account? <a href="SignUp.HTML">SignUP</a></p>
+        </form>
+    </div>
+</div>
+<script src="./login.js"></script>
+</body>
+</html>
