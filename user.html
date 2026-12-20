@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rased user Dashboard</title>
+    <!--بستدعي خط جديد من google font اسمه plus jakatra sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!--مكتبة الايقونات font awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<!--اللينك بتاعنا الطبيعي اللي بنربط  بي ال css-->
+<link rel="stylesheet" href="./user.css">
+</head>
+<body>
+    <div class="layout ">
+        <!--side -->
+        <section class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-location-dot logo__pin"></i><!--ال i دي بستدعي فيها الايقونات اللي انا محتاجاها -->
+                <h1 class="logo_name">Rased</h1>
+                <span class="logo_namear">راصد</span>
+            </div><!--close logo ده انا حاطه فيه اللوجو والاسم -->
+            <nav class="menue">
+                <a href="#" class="item_active "><i class="fa-solid fa-house"></i>Home</a>
+                <a href="#" class="item"><i class="fa-regular fa-file-lines"></i> My Reports</a>
+                <a href="#" class="item"><i class="fa-solid fa-circle-plus"></i> Create Report</a>
+                <a href="#" class="item"><i class="fa-solid fa-gear"></i> Settings</a>
+        <a href="#" class="item"><i class="fa-solid fa-arrow-right-from-bracket"></i> Log Out</a>
+            </nav>
+             <div class="sidebar"></div>
+        </section>
+        <!--main -->
+        <main class="main">
+            <!--الشريط اللي فوق -->
+            <header class="topbar">
+                <!--الجزء بتاع السيرش -->
+                <div class="search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" placeholder="Search for problems...">
+        </div>
+        <!-- الخط الفاصل -->
+          <span class="bar_divider"></span>
+
+        <!--الجزء بتاع البروفايل -->
+        <div class="btn_name">
+        <button class="profile">
+            <img src="./avatar (1).png" alt="img" class="profile_avatar">
+            <span class="profile_name">name</span>
+            <i class="fa-solid fa-chevron-down"></i>
+        </button>
+      </div>
+        </header>
+
+
+          <section class="hero-row">
+        <div class="hero">
+          <h2 class="hero_title">Together for a<br>Better Neighborhood</h2>
+          <span class="hero_underline"></span>
+        </div>
+
+        <a href="#" class="btn-report">
+          <i class="fa-solid fa-circle-plus"></i> Report a Problem
+        </a>
+      </section>
+
+      <section class="filters">
+        <div class="tabs">
+          
+          <button class="tab_active"><i class="fa-solid fa-table-cells-large"></i> All Reports</button>
+          <button class="tab"><i class="fa-regular fa-clock"></i> Pending</button>
+          <button class="tab"><i class="fa-solid fa-rotate"></i> In Progress</button>
+          <button class="tab"><i class="fa-solid fa-circle-check"></i> Resolved</button>
+        </div>
+
+        <button class="sort">Sort by: Latest <i class="fa-solid fa-chevron-down"></i>
+        </button><!--البشمهندس-->
+      </section>
+
+
+      <section class="Reports">
+        <article class="card">
+            <img src="./garbage.jpg" alt="garbage" class="card_img">
+            <div class="card_body ">
+                <h3 class="card_title">Garbage Overflowing</h3>
+                <p class="card_location"><i class="fa-solid fa-location-dot">
+                </i> El Shorouk City, Main Street</p>
+
+                <p class="card_desc">
+        There is a lot of garbage in front of the building and it has been there for days.</p>
+         <div class="card_meta">
+              <span><i class="fa-regular fa-thumbs-up"></i> 124</span>
+              <span><i class="fa-regular fa-comment-dots"></i> 32</span>
+              <span class="card_time">2 hours ago</span><!--البشمهندس-->
+            </div>
+             </div>
+
+             <div class="card_side">
+            <span class="status_pending"><i class="fa-regular fa-clock"></i> Pending</span>
+            <button class="card_more" aria-label="More options"><i class="fa-solid fa-ellipsis"></i></button>
+          </div>
+        </article>
+        <article class="card">
+            <img src="./streetlight.jpg" alt="broken streetlight" class="card_img">
+
+            <div class="card_body">
+            <h3 class="card_title">Broken Street Light</h3>
+            <p class="card_location"><i class="fa-solid fa-location-dot"></i> El Shorouk City, Near the Park</p>
+            <p class="card_desc">The street light is not working, making the area dangerous at night.</p>
+
+            <div class="card_meta">
+              <span><i class="fa-regular fa-thumbs-up"></i> 97</span>
+              <span><i class="fa-regular fa-comment-dots"></i> 18</span>
+              <span class="card_time">5 hours ago</span><!--البشمهندس-->
+
+            </div>
+          </div>
+
+          <div class="card_side">
+            <span class="status_progress"><i class="fa-solid fa-rotate"></i> In Progress</span>
+            <button class="card_more" aria-label="More options"><i class="fa-solid fa-ellipsis"></i></button>
+          </div>
+        </article>
+        
+        <article class="card">
+            <img src="./road-hole.jpg" alt="road-hole" class="card_img">
+             <div class="card_body">
+            <h3 class="card_title">Road Hole</h3>
+            <p class="card_location"><i class="fa-solid fa-location-dot"></i> El Shorouk City, 3rd District</p>
+            <p class="card_desc">A big hole in the road, please fix it soon.</p>
+
+            <div class="card_meta">
+              <span><i class="fa-regular fa-thumbs-up"></i> 203</span>
+              <span><i class="fa-regular fa-comment-dots"></i> 45</span>
+              <span class="card_time">1 day ago</span><!--البشمهندس-->
+            </div>
+          </div>
+          <div class="card_side">
+            <span class="status_resolved"><i class="fa-solid fa-circle-check"></i> Resolved</span>
+            <!--البشمهندس-->
+            <img src="./road-fixed.jpg" alt="road-fixed" class="card_after">
+            <button class="card_more" aria-label="More options"><i class="fa-solid fa-ellipsis"></i></button>
+          </div>
+        </article>
+
+
+      </section>
+        </main>
+    </div>
+</body>
+</html>
