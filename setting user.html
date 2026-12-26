@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rasd - Settings</title>
+  <link rel="stylesheet" href="setting user.css">
+</head>
+
+<body>
+
+  <aside class="sidebar">
+    <div class="logo">
+      <span class="pin">📍</span>
+      <strong>Rasd</strong>
+      <span lang="ar">راصد</span>
+    </div>
+    <nav>
+      <a href="#">🏠 Home</a>
+      <a href="#">📄 My Reports</a>
+      <a href="#">➕ Create Report</a>
+      <a href="#">🔔 Notifications <b class="badge">2</b></a>
+      <a href="#" class="active">⚙️ Settings</a>
+      <a href="#">↪️ Log Out</a>
+    </nav>
+  </aside>
+
+  <main>
+    <header class="topbar">
+      <input type="search" class="search" placeholder="🔍 Search for problems...">
+      <div class="user">🔔 <span class="line"></span> 👤 <span id="userName">Lamis Ahmed</span> ▾</div>
+    </header>
+
+    <section class="content">
+      <h1>Settings</h1>
+      <p class="subtitle">Update your basic information</p>
+
+      <form class="card" id="form" novalidate>
+        <div class="cover"></div>
+
+        <div class="photo">
+          <label for="photoInput" class="avatar" id="avatar">👤<span class="cam">📷</span></label>
+          <label for="photoInput" class="change-photo">Change photo</label>
+          <input type="file" id="photoInput" accept="image/*" hidden>
+        </div>
+
+        <div class="fields">
+          <label class="field">Full name
+            <span class="box">👤 <input id="fullName" type="text" placeholder="user name"></span>
+          </label>
+          <label class="field">Email
+            <span class="box">✉️ <input id="email" type="email" placeholder="Enter your Email"></span>
+          </label>
+          <label class="field">Phone number
+            <span class="box">📞 <input id="phone" type="tel" placeholder="Enter your phone number"></span>
+          </label>
+          <div class="field">
+            <label for="password">Password</label>
+            <span class="box">🔒 <input id="password" type="password" value="1234567890" readonly>
+              <button type="button" class="link" id="changePass">Change</button>
+            </span>
+          </div>
+          <label class="field full">Address
+            <span class="box">📍 <input id="address" type="text"
+                placeholder="El Shorouk City, 3rd District, Building 12, Apt 5"></span>
+          </label>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn cancel" id="cancel">Cancel</button>
+          <button type="submit" class="btn save">💾 Save changes</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="setting user.js"></script>
+</body>
+
+</html>
