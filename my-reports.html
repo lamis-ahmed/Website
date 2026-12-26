@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rasd | My Reports</title>
+  <link rel="stylesheet" href="my-reports.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- ========== Sidebar ========== -->
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-pin" data-icon="pin"></span>
+      <div>
+        <div class="brand-name">Rasd <span>راصد</span></div>
+        <small class="brand-sub">منصة البلاغات البلدية</small>
+      </div>
+    </div>
+
+    <p class="menu-label">MAIN MENU</p>
+    <nav class="menu">
+      <a href="#"><span data-icon="home"></span> Home</a>
+      <a href="#" class="active"><span data-icon="file"></span> My Reports</a>
+      <a href="#"><span data-icon="plus-circle"></span> Create Report</a>
+      
+    </nav>
+
+    <hr>
+
+    <p class="menu-label">PREFERENCES &amp; SUPPORT</p>
+    <nav class="menu">
+      <a href="#"><span data-icon="settings"></span> Settings</a>
+      <a href="#"><span data-icon="logout"></span> Log Out</a>
+    </nav>
+
+  
+  </aside>
+
+  <!-- ========== Main ========== -->
+  <main class="main">
+
+    <!-- Top bar -->
+    <header class="topbar">
+      <label class="search">
+        <span data-icon="search"></span>
+        <input type="text" id="searchInput" placeholder="Search reports, locations, ID...">
+      </label>
+      <div class="top-right">
+        <div class="user">
+          <span class="avatar">G</span>
+          <span class="user-name">Ganna Tamer</span>
+        </div>
+        <button class="btn-new" id="newReportBtn"><span data-icon="plus"></span> New Report</button>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <svg class="hero-city" viewBox="0 0 420 130" preserveAspectRatio="xMaxYMax meet" aria-hidden="true">
+        <g fill="#ffffff">
+          <rect x="10" y="80" width="34" height="50"/><rect x="50" y="55" width="30" height="75"/>
+          <rect x="88" y="20" width="26" height="110"/><rect x="120" y="60" width="38" height="70"/>
+          <rect x="166" y="40" width="30" height="90"/><rect x="204" y="70" width="34" height="60"/>
+          <rect x="246" y="15" width="28" height="115"/><rect x="282" y="50" width="40" height="80"/>
+          <rect x="330" y="75" width="30" height="55"/><rect x="368" y="35" width="36" height="95"/>
+        </g>
+      </svg>
+
+      <div class="hero-text">
+        <small>Hello, Ganna</small>
+        <h1>My Reports</h1>
+        <p>Every problem you reported, and how far it has come.</p>
+      </div>
+
+      <div class="chips">
+        <div class="chip"><strong data-stat="total">0</strong><span>Total Reports</span></div>
+        <div class="chip"><strong data-stat="pending">0</strong><span><i class="dot amber"></i>Pending</span></div>
+        <div class="chip"><strong data-stat="progress">0</strong><span><i class="dot sky"></i>In Progress</span></div>
+        <div class="chip"><strong data-stat="resolved">0</strong><span><i class="dot mint"></i>Resolved</span></div>
+      </div>
+
+      <div class="ring-box">
+        <div class="ring" id="ring">
+          <svg viewBox="0 0 80 80" aria-hidden="true">
+            <circle class="ring-bg" cx="40" cy="40" r="34"/>
+            <circle class="ring-fg" cx="40" cy="40" r="34"/>
+          </svg>
+          <div class="ring-text"><strong id="ringPercent">0%</strong><span>Resolved</span></div>
+        </div>
+        <small id="ringNote">0 of 0 completed</small>
+      </div>
+    </section>
+
+    <!-- Cards grid (cards are created by JavaScript) -->
+    <section class="grid" id="reportsGrid">
+      <section class="panel activity" id="activity">
+        <h3>Recent Activity &amp; Timeline</h3>
+        <div class="activity-body" id="activityBody"></div>
+      </section>
+    </section>
+
+  </main>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="my-reports.js"></script>
+</body>
+</html>
