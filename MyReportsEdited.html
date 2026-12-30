@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rasd | My Reports</title>
+  <link rel="stylesheet" href="MyReportsEdited.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="logo">
+      <span data-icon="pin"></span>
+      <div><b>Rased</b><b lang="ar" dir="rtl">راصد</b></div>
+    </div>
+    <p class="tagline" lang="ar" dir="rtl">منصة البلاغات البلدية</p>
+    <nav>
+      <button class="nav active" data-view="home"><span data-icon="home"></span>Home</button>
+      <button class="nav" data-view="mine"><span data-icon="file"></span>My Reports</button>
+      <button class="nav" data-open><span data-icon="plus"></span>Create Report</button>
+    </nav>
+    <div class="help">
+      <i>?</i><h3>Need Help?</h3><p>Contact us anytime</p>
+      <a href="#" id="learn">Learn More →</a>
+    </div>
+    <img class="city" src="images/city.jpg" alt="">
+  </aside>
+
+  <main>
+    <header>
+      <label class="search"><span data-icon="search"></span><input id="search" type="search" placeholder="Search reports..."></label>
+      <button class="bell" id="bell" aria-label="Notifications"><span data-icon="bell"></span><em></em></button>
+      <div class="user"><i>G</i>Ganna Tamer</div>
+      <button class="primary" data-open>+ New Report</button>
+    </header>
+
+    <section class="hero">
+      <p>Hello, Ganna</p>
+      <h1>My Reports</h1>
+      <p>Every problem you reported, and how far it has come.</p>
+    </section>
+
+    <section class="stats" id="stats"></section>
+
+    <div class="content">
+      <section class="reports" id="reports"></section>
+      <aside class="activity" id="activityBox">
+        <h2><span data-icon="pulse"></span>Recent Activity</h2>
+        <ul id="activity"></ul>
+      </aside>
+    </div>
+  </main>
+
+  <dialog id="dialog">
+    <form id="form">
+      <h2>New Report</h2>
+      <label>Title<input name="title" required maxlength="40"></label>
+      <label>Location<input name="place" required maxlength="50"></label>
+      <label>Description<textarea name="text" required maxlength="120"></textarea></label>
+      <label>Photo (optional)<input name="photo" type="file" accept="image/*"></label>
+      <div><button type="button" id="cancel">Cancel</button><button class="primary">Send report</button></div>
+    </form>
+  </dialog>
+  <script src="MyReportsEdited.js"></script>
+</body>
+</html>
