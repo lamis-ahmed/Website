@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rased | Admin Dashboard</title>
+  <link rel="stylesheet" href="AdminDashBoardEdited.css">
+</head>
+<body>
+  <!-- القائمة الجانبية -->
+  <aside class="sidebar">
+    <div class="logo"><span data-icon="pin"></span><b>Rased</b><b lang="ar" dir="rtl">راصد</b></div>
+    <nav id="nav"></nav>
+    <img class="city" src="images/city.jpg" alt="">
+  </aside>
+
+  <main>
+    <header>
+      <label class="search"><span data-icon="search"></span><input id="search" type="search" placeholder="Search for reports..."></label>
+      <button id="bell" aria-label="Notifications"><span data-icon="bell"></span><em>3</em></button>
+      <div class="user"><img src="images/admin.jpg" alt="">Admin</div>
+    </header>
+
+    <section class="hero">
+      <h1>Welcome, Admin!</h1>
+      <p>Together for a Cleaner &amp; Better Neighborhood</p>
+    </section>
+
+    <section class="stats" id="stats"></section>
+
+    <div class="row">
+      <section class="box">
+        <div class="head"><h2>Reports Analytics</h2>
+          <select id="range"><option value="30">Last 30 Days</option><option value="7">Last 7 Days</option></select>
+        </div>
+        <svg id="chart" viewBox="0 0 440 170"></svg>
+      </section>
+      <section class="box">
+        <div class="head"><h2>Reports Locations</h2><button class="link" id="viewMap">View Map</button></div>
+        <img class="map" src="images/map.jpg" alt="Map of report locations">
+      </section>
+    </div>
+
+    <section class="box" id="recent">
+      <div class="head"><h2>Recent Reports</h2><button class="link" id="viewAll">View All</button></div>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>#</th><th>Image</th><th>Title</th><th>Location</th><th>Status</th><th>Submitted By</th><th>Actions</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="dialog"><div id="dialogBody"></div><button id="close">Close</button></dialog>
+  <script src="AdminDashBoardEdited.js"></script>
+</body>
+</html>
