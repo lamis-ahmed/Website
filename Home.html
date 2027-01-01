@@ -6,6 +6,7 @@
   <title>Home page</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link rel="stylesheet" href="Home.css">
 </head>
 <body>
@@ -14,7 +15,7 @@
   <nav class="navbar">
     <div class="container">
      <a href="#" class="logo">
-  <img src="./WhatsApp Image 2026-12-18 at 11.42.41 AM.jpeg" alt="Rased logo">
+  <i class="fa-solid fa-location-dot"></i>
   <span>Rased</span>
      </a>
       <ul class="nav-links">
@@ -103,19 +104,19 @@
       <p class="section-sub">See what your neighbors are reporting and how fast issues get resolved.</p>
       <div class="reports">
         <article class="report">
+          <div class="report-img">🗑️</div>
+          <div class="report-body">
+            <h3>Overflowing trash bins</h3>
+            <p class="report-place">Park entrance</p>
+            <span class="badge pending">pending</span>
+          </div>
+        </article>
+        <article class="report">
           <div class="report-img">💡</div>
           <div class="report-body">
             <h3>Broken street lamp</h3>
             <p class="report-place">Block 4, Main Street</p>
             <span class="badge progress">In progress</span>
-          </div>
-        </article>
-        <article class="report">
-          <div class="report-img">🗑️</div>
-          <div class="report-body">
-            <h3>Overflowing trash bins</h3>
-            <p class="report-place">Park entrance</p>
-            <span class="badge pending">Under review</span>
           </div>
         </article>
         <article class="report">
@@ -167,5 +168,6 @@
     </div>
   </footer>
 
+  <script src="Home.js"></script>
 </body>
 </html>

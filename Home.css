@@ -103,12 +103,10 @@ a {
   color: #fff;
   font-size: 26px;
   font-weight: 700;
-   margin-right: 200px;
- 
 }
-.logo img {
-  height: 36px;
-  width: auto;
+.logo i {
+  color: var(--accent);
+  font-size: 30px;
 }
 .nav-links { 
     display: flex; 
@@ -130,7 +128,7 @@ a {
   /* Replace hero.jpg with your own image */
   background:
     linear-gradient(rgba(6, 6, 79, 0.65), rgba(6, 6, 79, 0.65)),
-    url('./WhatsApp\ Image\ 2026-12-18\ at\ 11.42.41\ AM\ \(1\).jpeg') center / cover,
+    url('./home\ picture.jpeg') center / cover,
     var(--navy-soft);
   min-height: 460px;
   display: flex;
@@ -184,12 +182,14 @@ a {
 .categories {
      background: var(--bg-soft); 
     }
-.cat-grid { 
-    display: grid;
-     grid-template-columns: repeat(5, 1fr);
-      gap: 18px;
-     }
+.cat-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+}
 .cat {
+  width: 200px;
   background: #fff;
   border-radius: 14px;
   padding: 26px 10px;
@@ -283,7 +283,7 @@ a {
   .steps,
   .reports,
   .footer-grid { grid-template-columns: 1fr; }
-  .cat-grid { grid-template-columns: repeat(2, 1fr); }
+  .cat { width: calc(50% - 9px); }
 }
 
 @media (prefers-reduced-motion: reduce) {
