@@ -1,0 +1,192 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Background */
+
+.logout-container {
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    background-color: #E8F2FF;
+}
+
+/* Background Image */
+
+.logout-container::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background-image: url("logout\ .png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    opacity: 0.80;
+
+    z-index: 0;
+}
+
+/* Logout Card */
+
+.logout-card {
+    position: relative;
+    z-index: 1;
+
+    background: rgba(255, 255, 255, 0.95);
+
+    width: 100%;
+    max-width: 440px;
+
+    padding: 40px 35px;
+
+    text-align: center;
+
+    border-radius: 22px;
+
+    box-shadow: 0 10px 40px rgba(23, 105, 194, 0.15);
+
+    border: 1px solid #E8F2FF;
+}
+
+/* Logo */
+
+.logo {
+    color: #1769C2;
+    margin-bottom: 30px;
+}
+
+.logo i {
+    font-size: 28px;
+}
+
+.logo h2 {
+    font-size: 27px;
+    margin-top: 5px;
+}
+
+.logo span {
+    color: #172B4D;
+    font-size: 13px;
+}
+
+/* Logout Icon */
+
+.logout-icon {
+    width: 90px;
+    height: 90px;
+
+    background: #E8F2FF;
+    color: #1769C2;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 0 auto 25px;
+}
+
+.logout-icon i {
+    font-size: 38px;
+}
+
+/* Text */
+
+h1 {
+    color: #172B4D;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #718096;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+
+.buttons {
+    display: flex;
+    gap: 12px;
+}
+
+button {
+    flex: 1;
+
+    padding: 14px 10px;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cancel-btn {
+    background: #E8F2FF;
+    color: #1769C2;
+}
+
+.cancel-btn:hover {
+    background: #D5E7FF;
+}
+
+.logout-btn {
+    background: #1769C2;
+    color: white;
+}
+
+.logout-btn:hover {
+    background: #0E4F9B;
+    transform: translateY(-2px);
+}
+
+/* Footer */
+
+.footer {
+    margin-top: 30px;
+    color: #8A9BB5;
+    font-size: 12px;
+}
+
+.footer i {
+    color: #1769C2;
+}
+
+/* Responsive */
+
+@media (max-width: 480px) {
+
+    .logout-card {
+        padding: 35px 20px;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+}
