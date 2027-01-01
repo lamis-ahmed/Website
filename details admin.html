@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rasd | Report Details</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="details admin.css">
+</head>
+<body>
+<aside>
+  <div class="logo"><i class="fa-solid fa-location-dot"></i><b>Rasd</b><span>راصد</span></div>
+  <a href="#" class="btn"><i class="fa-solid fa-table-cells-large"></i> Dashboard</a>
+</aside>
+
+<div class="page">
+  <header>
+    <label class="search"><i class="fa-solid fa-magnifying-glass"></i><input placeholder="Search for reports..."></label>
+    <div class="user"><i class="fa-regular fa-bell"></i><i class="fa-solid fa-circle-user avatar"></i> Admin <i class="fa-solid fa-chevron-down"></i></div>
+  </header>
+
+  <div class="banner">
+    <a href="#"><i class="fa-solid fa-arrow-left"></i> Back to Dashboard</a>
+    <p>Together for<br>a Better Community</p>
+  </div>
+
+  <main>
+    <div>
+      <section class="card report">
+        <div class="slider">
+          <img id="photo" src="road.jpg" alt="Road hole">
+          <span id="counter">1/1</span>
+          <div class="arrows"><button id="prev" aria-label="Previous">‹</button><button id="next" aria-label="Next">›</button></div>
+        </div>
+        <div>
+          <h1>Road Hole</h1>
+          <p class="chip"><i class="fa-solid fa-location-dot"></i> El Shorouk City, 3rd District</p>
+          <p><small>Reported by</small><br><b>Omar Hassan</b><br><small>Dec 24, 2026, 4:07 PM</small></p>
+          <span class="status badge pending">Pending</span>
+          <h3>Description</h3>
+          <p>A big hole in the road, please fix it soon. It has been getting bigger every week and cars are swerving to avoid it, which makes the street dangerous.</p>
+        </div>
+        <ul class="info">
+          <li><i class="fa-solid fa-location-dot"></i><b>Location</b>El Shorouk City</li>
+          <li><i class="fa-regular fa-calendar"></i><b>Submitted On</b>Dec 24, 2026</li>
+          <li><i class="fa-solid fa-road"></i><b>Category</b>Road</li>
+          <li><i class="fa-regular fa-clock"></i><b>Status</b><span class="status badge pending">Pending</span></li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <div class="row">
+          <h2>Comments (<span id="count">0</span>)</h2>
+          <select id="sort" aria-label="Sort"><option value="new">Newest First</option><option value="old">Oldest First</option></select>
+        </div>
+        <div id="comments"></div>
+        <form id="commentForm"><input id="commentInput" placeholder="Write a comment..." required><button class="btn" aria-label="Send"><i class="fa-solid fa-paper-plane"></i></button></form>
+      </section>
+    </div>
+
+    <div>
+      <section class="card">
+        <h2><i class="fa-solid fa-gear"></i> Manage Report</h2>
+        <h3>Change Status</h3>
+        <select id="statusSelect" aria-label="Status"><option>Pending</option><option>In Progress</option><option>Resolved</option></select>
+        <button class="btn" id="updateBtn">✓ Update Status</button>
+        <h3>Upload Solution Image</h3>
+        <label class="drop" id="drop"><i class="fa-regular fa-image"></i><span id="fileName">Drag &amp; Drop or Choose Image (JPG, PNG)</span><input type="file" id="file" accept="image/png,image/jpeg" hidden></label>
+        <button class="btn" id="uploadBtn">Upload Image</button>
+        <h3>Admin Notes</h3>
+        <textarea id="notes" maxlength="500" placeholder="Add a note..."></textarea>
+        <small id="chars">0 / 500</small>
+        <button class="btn" id="saveBtn">Save Changes</button>
+      </section>
+
+      <section class="card">
+        <h2><i class="fa-solid fa-bolt"></i> Report Activity</h2>
+        <ol id="activity"><li><small>Dec 24, 4:07 PM</small><br>Report submitted by Omar Hassan</li></ol>
+      </section>
+    </div>
+  </main>
+</div>
+<script src="details admin.js"></script>
+</body>
+</html>
